@@ -1,0 +1,27 @@
+\section{Computational Verification Details}
+\label{app:computational-verification}
+
+The proof in the body of the paper is purely theoretical.  We used computation
+only to check small examples that reflect the algebraic mechanisms in the
+proof.  The script
+\[
+        \texttt{src/verify\_nullstellensatz\_examples.py}
+\]
+was run in Python 3.12.8 with SymPy 1.14.0 \cite{meurer2017sympy}.  The output
+files were reproduced deterministically.
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+    \item For $I=(x^2,xy)$, SymPy verifies that $x\notin I$ but
+    $x^2\in I$.  This matches \exampleref{ex:radical-needed}.
+    \item For $J=(x^2,xy,tx-1)$, the Groebner basis contains $1$.  This
+    matches the explicit certificate in \exampleref{ex:rabinowitsch-certificate}.
+    \item For $J=(x^2,xy,ty-1)$, the Groebner basis does not contain $1$.
+    Indeed $(0,1,1)$ is a common zero, so the enlarged ideal is proper.
+    \item Over $\mathbb R$, the ideal $(x^2+1)$ is proper but has no real zero.
+    This is the computational counterpart of
+    \exampleref{ex:real-counterexample}.
+\end{itemize}
+
+These computations are illustrative rather than evidential for the general
+theorem.  They are included because they make the ideal-membership certificates
+in Rabinowitsch's trick visible in concrete small rings.

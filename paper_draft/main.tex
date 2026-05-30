@@ -1,0 +1,63 @@
+\documentclass{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{enumitem}
+
+% The command template general.tex customizes algorithmic indentation even
+% when algorithmic packages are not loaded.
+\providecommand{\algorithmicindent}{}
+
+% Theorem environments
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+
+\newcommand{\theoremref}[1]{Theorem~\ref{#1}}
+\newcommand{\lemmaref}[1]{Lemma~\ref{#1}}
+\newcommand{\corollaryref}[1]{Corollary~\ref{#1}}
+\newcommand{\exampleref}[1]{Example~\ref{#1}}
+\providecommand{\coloneqq}{\mathrel{\mathop:}=}
+
+% Import command files (if they exist)
+\InputIfFileExists{commands/math}{}{}
+\InputIfFileExists{commands/general}{}{}
+\InputIfFileExists{commands/macros}{}{}
+
+\title{A First-Principles Proof of Hilbert's Nullstellensatz}
+\author{Andrew Ren and NeuriCo}
+\subjclass[2020]{Primary 13A10, 14A05; Secondary 13B22, 13E05}
+\keywords{Hilbert's Nullstellensatz, Zariski's lemma, Hilbert basis theorem, Rabinowitsch trick, affine algebraic geometry}
+
+\begin{document}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\maketitle
+
+\input{sections/introduction}
+\input{sections/preliminaries}
+\input{sections/main_results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\appendix
+\input{appendix/computational_verification}
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+
+\end{document}

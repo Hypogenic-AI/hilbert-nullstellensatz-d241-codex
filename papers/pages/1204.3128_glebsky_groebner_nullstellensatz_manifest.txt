@@ -1,0 +1,6 @@
+PDF: papers/1204.3128_glebsky_groebner_nullstellensatz.pdf
+Total pages: 3
+Pages per chunk: 3
+
+Chunks:
+  1204.3128_glebsky_groebner_nullstellensatz_chunk_001.pdf: pages 1-3

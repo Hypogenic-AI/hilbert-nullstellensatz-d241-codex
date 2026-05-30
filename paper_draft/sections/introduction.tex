@@ -1,0 +1,49 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Hilbert's Nullstellensatz is the first precise form of the idea that affine
+algebraic geometry is controlled by commutative algebra.  If
+$A=k[x_1,\ldots,x_n]$ is a polynomial ring over an algebraically closed field,
+then the zero set of an ideal $I\subseteq A$ determines not $I$ itself, but its
+radical.  The strong form of the theorem says exactly that the polynomials
+vanishing on the common zeros of $I$ are the elements of $\sqrt I$.
+
+The theorem goes back to Hilbert's work on invariant theory
+\cite{hilbert1893invariantensysteme}.  The reduction from the weak form to the
+strong form is usually attributed to Rabinowitsch \cite{rabinowitsch1930zum},
+and Zariski gave a short proof designed to avoid heavier geometric machinery
+\cite{zariski1947new}.  Modern treatments often present the result through
+Zariski's lemma, Noether normalization, Jacobson rings, or Groebner bases; see,
+for example, \cite{atiyah1969introduction,milne2024ag,gathmann2002ag,
+conradmaximalideals,allcock2005nullstellensatz,grayson2001nullstellensatz,
+may2003munshi}.
+Historical accounts are discussed in \cite{stevens2023early}.
+
+The purpose of this paper is not to prove a new theorem.  We instead assemble a
+single proof whose dependencies are stated explicitly and kept close to a first
+course in ring theory.  The central point is a denominator proof of Zariski's
+lemma: a field generated as a $k$-algebra cannot contain a transcendental
+one-variable polynomial subring after only finitely many denominators have been
+inverted.  This obstruction replaces Noether normalization and dimension
+theory in the main line of the argument.
+
+Our proof package has three concrete features.
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+    \item We prove the Hilbert basis theorem by leading coefficients and use it
+    to place every proper ideal of $k[x_1,\ldots,x_n]$ inside a maximal ideal.
+    \item We prove Zariski's lemma by reducing the transcendental case to the
+    elementary fact that $F[t,1/f]$ is not a field.
+    \item We prove both the maximal-ideal and common-zero forms of the weak
+    Nullstellensatz and then obtain the strong form by Rabinowitsch's trick.
+\end{itemize}
+
+We also record small computational checks, using SymPy \cite{meurer2017sympy},
+that mirror the proof mechanisms.  These checks do not prove the theorem; they
+only display explicit ideal-membership certificates in small examples.
+
+The paper is organized as follows.  \secref{sec:preliminaries} fixes notation
+and first-course conventions.  \secref{sec:main-results} contains the complete
+proofs of the Hilbert basis theorem, Zariski's lemma, the weak
+Nullstellensatz, and the strong Nullstellensatz.  \secref{sec:discussion}
+explains how this proof relates to other approaches and lists open expository
+questions.  The appendix records the computational verification examples.

@@ -1,0 +1,69 @@
+\section{Preliminaries}
+\label{sec:preliminaries}
+
+All rings in this paper are commutative and have a multiplicative identity.
+Ring homomorphisms preserve the identity.  If $k$ is a field and
+$n\geq 0$, we write
+\[
+        A_n \coloneqq k[x_1,\ldots,x_n],
+\]
+with the convention $A_0=k$.
+
+\begin{definition}
+An ideal $I$ of a ring $R$ is \emph{proper} if $I\neq R$.  A ring $R$ is
+\emph{Noetherian} if every ascending chain of ideals of $R$ stabilizes.
+\end{definition}
+
+\begin{definition}
+Let $k$ be a field and let $A_n=k[x_1,\ldots,x_n]$.
+For an ideal $I\subseteq A_n$, its \emph{zero set} is
+\[
+        V(I)\coloneqq \{a\in k^n : f(a)=0 \text{ for every } f\in I\}.
+\]
+For a subset $X\subseteq k^n$, its \emph{vanishing ideal} is
+\[
+        I(X)\coloneqq \{f\in A_n : f(a)=0 \text{ for every } a\in X\}.
+\]
+The \emph{radical} of an ideal $I$ is
+\[
+        \sqrt I\coloneqq \{f\in A_n : f^N\in I \text{ for some } N\geq 1\}.
+\]
+For $a=(a_1,\ldots,a_n)\in k^n$, the associated \emph{point ideal} is
+\[
+        \mathfrak m_a\coloneqq (x_1-a_1,\ldots,x_n-a_n).
+\]
+\end{definition}
+
+\begin{definition}
+A field $k$ is \emph{algebraically closed} if every nonconstant polynomial in
+$k[t]$ has a root in $k$.
+\end{definition}
+
+\begin{lemma}
+\label{lem:point-ideals}
+For every $a\in k^n$, the point ideal $\mathfrak m_a$ is maximal in $A_n$.
+\end{lemma}
+
+\begin{proof}
+Evaluation at $a$ defines a surjective $k$-algebra homomorphism
+\[
+        \operatorname{ev}_a:A_n\longrightarrow k,\qquad f\longmapsto f(a).
+\]
+Its kernel contains each generator $x_i-a_i$ of $\mathfrak m_a$.  Conversely,
+if $f\in\ker(\operatorname{ev}_a)$, then repeated division by
+$x_i-a_i$ gives
+\[
+        f=f(a)+(x_1-a_1)q_1+\cdots+(x_n-a_n)q_n
+\]
+for suitable $q_i\in A_n$.  Since $f(a)=0$, we have
+$f\in\mathfrak m_a$.  Thus $A_n/\mathfrak m_a\simeq k$, so
+$\mathfrak m_a$ is maximal.
+\end{proof}
+
+We use the following standard facts from first-course commutative algebra
+without reproving them: Euclidean division in $F[t]$ for a field $F$,
+unique factorization in $F[t]$, irreducible elements of $F[t]$ being prime,
+the existence and uniqueness of minimal polynomials for algebraic elements,
+and the equivalence between maximal ideals and field quotients.  These are
+standard background for the Nullstellensatz; see
+\cite[Chapters 1 and 5]{atiyah1969introduction}.

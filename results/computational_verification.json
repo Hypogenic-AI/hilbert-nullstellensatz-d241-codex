@@ -1,0 +1,42 @@
+{
+  "environment": {
+    "python": "3.12.8",
+    "sympy": "1.14.0",
+    "platform": "Linux-5.15.0-177-generic-x86_64-with-glibc2.35"
+  },
+  "radical_membership_example": {
+    "ideal": "(x^2, x*y)",
+    "groebner_basis": [
+      "x**2",
+      "x*y"
+    ],
+    "x_in_I": false,
+    "x_squared_in_I": true,
+    "interpretation": "x is not in I, but x^2 is in I, so x is in sqrt(I)."
+  },
+  "rabinowitsch_positive_example": {
+    "enlarged_ideal": "(x^2, x*y, t*x - 1)",
+    "groebner_basis": [
+      "1"
+    ],
+    "contains_unit": true,
+    "explicit_certificate": "1 = t^2*x^2 - (t*x - 1)*(t*x + 1)",
+    "explicit_certificate_holds": true
+  },
+  "rabinowitsch_negative_example": {
+    "enlarged_ideal": "(x^2, x*y, t*y - 1)",
+    "groebner_basis": [
+      "t*y - 1",
+      "x"
+    ],
+    "contains_unit": false,
+    "interpretation": "y does not vanish on V(x^2,xy), so no unit certificate appears."
+  },
+  "non_algebraically_closed_counterexample": {
+    "ideal": "(x^2 + 1) in R[x]",
+    "proper_over_QQ_model": true,
+    "discriminant": "-4",
+    "has_real_root": false,
+    "interpretation": "The ideal is proper, but the real zero set is empty."
+  }
+}

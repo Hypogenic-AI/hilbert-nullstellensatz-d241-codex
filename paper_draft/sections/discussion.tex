@@ -1,0 +1,36 @@
+\section{Discussion}
+\label{sec:discussion}
+
+The proof above is designed to make every nontrivial dependency visible.  The
+Hilbert basis theorem supplies finite generation and maximal ideals without
+using Zorn's lemma.  Zariski's lemma supplies the algebraic input needed to turn
+maximal ideals into points.  Rabinowitsch's trick then turns the geometric
+condition ``$g$ vanishes on $V(I)$'' into the algebraic certificate
+$g^N\in I$.
+
+The denominator proof of Zariski's lemma is the main simplifying choice.  It is
+close in spirit to Zariski's original proof \cite{zariski1947new} and to later
+short expositions such as \cite{allcock2005nullstellensatz,
+grayson2001nullstellensatz,azarang2015one}.  Other standard routes are more
+structural.  Noether normalization gives a powerful conceptual proof, Jacobson
+ring arguments give a broader finite-type statement, and Groebner bases give
+algorithmic certificates; see \cite{atiyah1969introduction,conradmaximalideals,
+swanmunshi,cox2015ideals,glebsky2012proof,almira2007nullstellensatz}.  Those
+approaches are valuable, but they introduce machinery beyond the target level of
+this exposition.
+
+There are two useful limitations to keep in view.  First, algebraic closedness
+is not cosmetic, as \exampleref{ex:real-counterexample} shows.  Second,
+\theoremref{thm:strong} is not an effective Nullstellensatz: the proof produces
+some exponent $N$ after clearing denominators, but it does not bound $N$ in
+terms of the degrees of the generators.
+
+Several expository questions remain natural.
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+    \item Can this proof be formalized in a proof assistant while retaining the
+    same elementary structure?
+    \item What is the shortest denominator proof of Zariski's lemma that is
+    still readable before a full treatment of localization?
+    \item Can the Jacobson-ring formulation be introduced as a direct
+    continuation of this proof without losing the first-principles character?
+\end{itemize}

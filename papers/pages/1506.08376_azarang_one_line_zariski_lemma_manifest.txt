@@ -1,0 +1,6 @@
+PDF: papers/1506.08376_azarang_one_line_zariski_lemma.pdf
+Total pages: 2
+Pages per chunk: 3
+
+Chunks:
+  1506.08376_azarang_one_line_zariski_lemma_chunk_001.pdf: pages 1-2
